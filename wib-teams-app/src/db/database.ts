@@ -2,7 +2,8 @@ import sqlite3 from 'sqlite3';
 import { open, Database } from 'sqlite';
 import path from 'path';
 
-const dbPath = path.resolve(__dirname, '../../wib_data.sqlite');
+// Use DB_PATH from env if available (e.g. for Render persistent disk like /data/wib_data.sqlite)
+const dbPath = process.env.DB_PATH || path.resolve(__dirname, '../../wib_data.sqlite');
 
 let dbInstance: Database | null = null;
 
