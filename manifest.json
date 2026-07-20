@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "7a3cf932-b883-4a0d-9b51-7e8c156f4d1a",
+  "packageName": "com.tylertech.wibqa",
+  "developer": {
+    "name": "Tyler Technologies",
+    "websiteUrl": "https://www.tylertech.com",
+    "privacyUrl": "https://www.tylertech.com/privacy",
+    "termsOfUseUrl": "https://www.tylertech.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "WIB Q&A",
+    "full": "WIB Questions and Answers Bot"
+  },
+  "description": {
+    "short": "A simple yet dynamic interface for Questions and Answers.",
+    "full": "Add WIB to your group chat to ask questions, provide answers, vote on solutions, and export resolved questions to Confluence."
+  },
+  "accentColor": "#45558d",
+  "bots": [
+    {
+      "botId": "00000000-0000-0000-0000-000000000000",
+      "scopes": [
+        "team",
+        "groupchat"
+      ],
+      "isNotificationOnly": false,
+      "supportsFiles": false,
+      "commandLists": [
+        {
+          "scopes": [
+            "team",
+            "groupchat"
+          ],
+          "commands": [
+            {
+              "title": "ask",
+              "description": "Ask a question to WIB to see if it has been answered before."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://example.com/config",
+      "canUpdateConfiguration": true,
+      "scopes": [
+        "team",
+        "groupchat"
+      ],
+      "context": [
+        "channelTab",
+        "privateChatTab",
+        "meetingChatTab",
+        "meetingDetailsTab",
+        "meetingSidePanel",
+        "meetingStage"
+      ]
+    }
+  ],
+  "validDomains": [
+    "example.com"
+  ],
+  "webApplicationInfo": {
+    "id": "00000000-0000-0000-0000-000000000000",
+    "resource": "api://example.com/00000000-0000-0000-0000-000000000000"
+  }
+}
